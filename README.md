@@ -15,4 +15,21 @@ passward: Asd#1234
 admin account password and email
 
 ## log in page
-https://cdn.discordapp.com/attachments/1184439477482049559/1373273865794621511/image.png?ex=686280f3&is=68612f73&hm=1202661c1ef6827bf8904938626393887faee57f596b815170d5efa7b1d12bb9&
+![image](https://github.com/user-attachments/assets/c019ca0f-f286-4e8b-814b-0afe855db307)
+## sign in page
+![image](https://github.com/user-attachments/assets/d9545c20-0ef3-4fc7-b65f-ba19de22c228)
+## home page
+![image](https://github.com/user-attachments/assets/19107180-b507-4ad1-9eef-6bd19feabfcc)
+## create post
+![image](https://github.com/user-attachments/assets/c9935f2a-1c5a-4c28-89ef-aad3d92f257c)
+![image](https://github.com/user-attachments/assets/adf85dac-b2da-48c1-a7fc-505aa16a9050)
+## consltation
+![image](https://github.com/user-attachments/assets/30e89520-7489-4e8a-91e9-228411da46b3)
+## settings
+![image](https://github.com/user-attachments/assets/fcdee1c8-1435-4de2-a049-d28a0955c13e)
+## profile
+![image](https://github.com/user-attachments/assets/9d477f9f-207f-4c00-a7cd-1bc6e0244f7b)
+## notification
+![image](https://github.com/user-attachments/assets/1bdf9b56-2d6a-4582-9931-c25df7e7e2ed)
+## messages
+![image](https://github.com/user-attachments/assets/d3ec787d-8ad9-4245-ae8f-0b6d86129cbc)
